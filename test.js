@@ -1,4 +1,4 @@
-function add (x, y){
+function add master(x, y){
 	console.log(x);
 	console.log(y);
 	console.log(x + y);
